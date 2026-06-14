@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meet Thandeka — A system that runs your company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@300..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="progress"><span id="progressFill"></span></div>
+
+  <!-- Floating brand pill -->
+  <nav class="brandpill">
+    <span class="brand-dot"></span>
+    <span class="brand-name">Thandeka's week</span>
+    <span class="brand-tag">a short story</span>
+  </nav>
+
+  <!-- Chapter dots -->
+  <nav class="dots" id="dots" aria-label="chapters"></nav>
+
+  <!-- Scene 0 — Meet Thandeka -->
+  <section class="scene scene--hero" id="s0">
+    <div class="hero-inner">
+      <p class="eyebrow">A short story about one very tired manager</p>
+      <h1 class="reveal">Meet <span class="accent">Thandeka.</span></h1>
+      <p class="lede reveal">She runs the whole company — sales, the warehouse, finance, the people side, all of it lands on her desk. Forty staff and counting. She's brilliant at her job. The tools she's been handed? Less so.</p>
+      <p class="scroll-hint reveal">Scroll to follow her week ↓</p>
+    </div>
+  </section>
+
+  <!-- Scene 1 — Her world is scattered -->
+  <section class="scene" id="s1">
+    <div class="scene-inner">
+      <p class="eyebrow">9:04pm</p>
+      <h2 class="reveal">It's late. Thandeka is still at her desk.</h2>
+      <p class="body reveal">Not because she loves spreadsheets. Nobody loves spreadsheets.</p>
+      <div class="silos">
+        <div class="silo reveal" data-dept="Sales">Sales track their deals in their own spreadsheet.</div>
+        <div class="silo reveal" data-dept="Stock">The warehouse counts stock by hand. On Fridays.</div>
+        <div class="silo reveal" data-dept="Finance">Finance has its own numbers — that never quite match.</div>
+        <div class="silo reveal" data-dept="People">Leave and contracts? An inbox and a drawer.</div>
+      </div>
+      <p class="body body--dim reveal">So when someone asks one simple thing — <strong>"are we actually making money this month?"</strong> — even Thandeka, who <em>runs</em> the place, needs an hour, four tabs, and a small prayer.</p>
+    </div>
+  </section>
+
+  <!-- Scene 2 — What she needs has a name -->
+  <section class="scene scene--center scene--lifted" id="s2">
+    <span class="ghost" data-speed="0.3">one place</span>
+    <div class="scene-inner">
+      <p class="eyebrow">Here's the fix</p>
+      <h2 class="reveal">Everything Thandeka is missing is really just one thing:<br><span class="accent">one place where it all connects.</span></h2>
+      <p class="body reveal">Where sales, stock, finance and the people team all share the <strong>same information</strong> — and it updates itself the moment anything changes.</p>
+      <p class="define reveal">That place has a name.<br><span class="define-word">An ERP.</span></p>
+      <p class="body body--dim reveal">It stands for "Enterprise Resource Planning" — a mouthful that simply means <strong>the one system your whole company runs on.</strong> Forget the name. Watch what it does.</p>
+    </div>
+  </section>
+
+  <!-- Scene 3 — One connected hub -->
+  <section class="scene scene--center" id="s3">
+    <div class="scene-inner">
+      <h2 class="reveal">Watch the mess turn into one connected system.</h2>
+      <div class="hub" id="hub">
+        <div class="hub-core">Thandeka's<br>Company</div>
+        <div class="hub-node" data-i="0">Sales</div>
+        <div class="hub-node" data-i="1">Stock</div>
+        <div class="hub-node" data-i="2">Finance</div>
+        <div class="hub-node" data-i="3">People</div>
+        <div class="hub-node" data-i="4">Operations</div>
+        <svg class="hub-lines" id="hubLines" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+      <div class="hub3d" id="hub3d" aria-hidden="true"></div>
+      <p class="body reveal">Each team still does its own thing — but watch the dots: that's <strong>real information</strong> moving between departments, all on its own. One set of numbers. No more <em>final_FINAL_v3</em>.</p>
+    </div>
+  </section>
+
+  <!-- Scene 4 — Watch it work -->
+  <section class="scene" id="s4">
+    <div class="scene-inner">
+      <p class="eyebrow">One action. The whole company keeps up.</p>
+      <h2 class="reveal">A customer places an order.</h2>
+      <div class="chain" id="chain">
+        <div class="chain-step" data-step="0">
+          <span class="chain-tag">Sales</span>
+          <p>Order #418 captured — <strong>R12,400</strong></p>
+        </div>
+        <div class="chain-arrow">→</div>
+        <div class="chain-step" data-step="1">
+          <span class="chain-tag">Stock</span>
+          <p>Items reserved — stock drops <strong>automatically</strong></p>
+        </div>
+        <div class="chain-arrow">→</div>
+        <div class="chain-step" data-step="2">
+          <span class="chain-tag">Finance</span>
+          <p>Invoice raised — revenue <strong>recognised</strong></p>
+        </div>
+        <div class="chain-arrow">→</div>
+        <div class="chain-step" data-step="3">
+          <span class="chain-tag">Operations</span>
+          <p>Delivery scheduled for Thursday</p>
+        </div>
+      </div>
+      <p class="body reveal">One order, typed in <strong>once.</strong> Four departments updated themselves before Thandeka even looked up. No double entry. No arguing about whose numbers are right.</p>
+    </div>
+  </section>
+
+  <!-- Scene 5 — Where most ERPs stop -->
+  <section class="scene scene--center scene--lifted" id="s5">
+    <div class="scene-inner">
+      <p class="eyebrow">Most systems stop here</p>
+      <h2 class="reveal">They hand you a dashboard…<br>and then wander off.</h2>
+      <div class="dead-dash reveal">
+        <div class="dd-row"><span>Overdue invoices</span><span class="dd-num">7</span></div>
+        <div class="dd-row"><span>Low-stock items</span><span class="dd-num">3</span></div>
+        <div class="dd-row"><span>Contracts expiring soon</span><span class="dd-num">4</span></div>
+        <div class="dd-foot">Last checked by you. Obviously.</div>
+      </div>
+      <p class="body body--dim reveal">It shows you the problems. It just expects you to sit and <strong>babysit them</strong> — like a very expensive sticky note. The numbers wait for you. They never come to you.</p>
+    </div>
+  </section>
+
+  <!-- Scene 6 — The AI agent comes to her -->
+  <section class="scene scene--center" id="s6">
+    <div class="scene-inner">
+      <p class="eyebrow">So I built one that doesn't wander off</p>
+      <h2 class="reveal">It keeps watch for her —<br>and <span class="accent">comes to her.</span></h2>
+      <p class="body reveal">Thandeka isn't staring at a dashboard. She's doing actual work. Meanwhile, the assistant quietly scans every department…</p>
+
+      <div class="agent-scene" id="agentScene">
+        <div class="scan-row">
+          <div class="scan-chip" data-d="Sales">Sales</div>
+          <div class="scan-chip" data-d="Stock">Stock</div>
+          <div class="scan-chip" data-d="Finance">Finance</div>
+          <div class="scan-chip alert" data-d="People">People</div>
+          <div class="scan-chip" data-d="Operations">Operations</div>
+        </div>
+        <div class="agent-orb" id="agentOrb">◍</div>
+        <div class="agent-toast" id="agentToast">
+          <div class="agent-avatar">◍</div>
+          <div class="agent-body">
+            <strong>Your assistant</strong>
+            <p>Heads up, Thandeka — Thabo's contract ends in <b>5 days</b>. Want me to start the renewal before it becomes a Monday problem?</p>
+            <div class="agent-actions">
+              <button class="agent-btn agent-btn--primary">Yes, start it</button>
+              <button class="agent-btn">Remind me Monday</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="spotlight reveal">This is the part most systems simply can't do.</p>
+      <p class="body body--dim reveal">It did the watching. It spotted the thing. It came to her — with the fix already half-done. That's the difference between a screen you have to check and an assistant that's actually got your back.</p>
+    </div>
+  </section>
+
+  <!-- Scene 7 — It moulds to her -->
+  <section class="scene scene--center scene--lifted" id="s7">
+    <div class="scene-inner">
+      <p class="eyebrow">And it bends to fit you</p>
+      <h2 class="reveal">Most software makes you work its way.<br><span class="accent">This one learns yours.</span></h2>
+      <p class="body reveal">Thandeka's company doesn't run like a bank or a bakery. So the system doesn't pretend it does — it shapes itself around how <strong>her</strong> team actually works.</p>
+      <div class="mould reveal" id="mould">
+        <div class="mould-chip">Sales pipeline stage</div>
+        <div class="mould-chip">Stock reorder point</div>
+        <div class="mould-chip">Approval limit</div>
+        <div class="mould-chip">Probation period</div>
+        <div class="mould-chip">Delivery zone</div>
+      </div>
+      <p class="body body--dim reveal">Her words. Her process. Her rules. The software adapts — Thandeka doesn't have to.</p>
+    </div>
+  </section>
+
+  <!-- Scene 8 — She just asks (ephemeral dashboard) -->
+  <section class="scene scene--center" id="s8">
+    <span class="ghost" data-speed="0.3">just ask</span>
+    <div class="scene-inner">
+      <p class="eyebrow">And when she needs to see something new…</p>
+      <h2 class="reveal">She doesn't file an IT ticket.<br>She just <span class="accent">asks.</span></h2>
+      <p class="body reveal">No waiting. No developer. No "we'll get to it next quarter." She types what she wants to see — and it appears, for exactly as long as she needs it.</p>
+
+      <div class="ask-stage" id="askStage">
+        <div class="ask-bar">
+          <span class="ask-prompt">Ask for a dashboard…</span>
+          <span class="ask-typed" id="askTyped"></span>
+          <span class="ask-caret" id="askCaret">|</span>
+        </div>
+        <div class="ask-result" id="askResult">
+          <div class="dash-head">This month · At a glance</div>
+          <div class="dash-grid">
+            <div class="dash-card" data-c="0"><span class="dash-k">Revenue</span><span class="dash-v">R412k</span></div>
+            <div class="dash-card" data-c="1"><span class="dash-k">Orders</span><span class="dash-v">318</span></div>
+            <div class="dash-card" data-c="2"><span class="dash-k">On leave</span><span class="dash-v">6</span></div>
+            <div class="dash-card dash-card--wide" data-c="3">
+              <span class="dash-k">Revenue by channel</span>
+              <div class="bars">
+                <div class="bar"><i style="--h:80%"></i><small>Retail</small></div>
+                <div class="bar"><i style="--h:60%"></i><small>Online</small></div>
+                <div class="bar"><i style="--h:42%"></i><small>Wholesale</small></div>
+                <div class="bar"><i style="--h:28%"></i><small>Service</small></div>
+                <div class="bar"><i style="--h:16%"></i><small>Other</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="dash-foot">Built in 1.2 seconds · gone the moment she's done</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene 9 — The reveal -->
+  <section class="scene scene--center" id="s9">
+    <div class="scene-inner">
+      <p class="eyebrow">One last thing</p>
+      <h2 class="reveal">Thandeka isn't real.</h2>
+      <p class="lede reveal">But everything you watched her use — the one connected system, the updates that happen by themselves, the assistant that comes to you, the dashboards that build themselves — <strong>every bit of it is real.</strong> I can build all of it.</p>
+      <p class="closing reveal">And this little story you just scrolled through? <span class="accent">I built that too.</span></p>
+      <p class="scroll-hint reveal">So — who am I? ↓</p>
+    </div>
+  </section>
+
+  <!-- Scene 10 — The CV -->
+  <section class="scene scene--center scene--final" id="s10">
+    <div class="scene-inner">
+      <p class="eyebrow">Who built this</p>
+      <div class="cv-card reveal">
+        <div class="cv-avatar">NH</div>
+        <h2 class="cv-name">Nosipho Hlikhla</h2>
+        <p class="cv-role">App Developer &amp; AI Engineer</p>
+        <p class="cv-blurb">I design and ship real software — mobile apps and AI systems that do the work, not just display it. The experience you just scrolled through is exactly the kind of thing I build, end to end.</p>
+        <div class="cv-stats">
+          <div class="cv-stat"><span class="cv-num" data-to="8">0</span><span class="cv-plus">+</span><span class="cv-lbl">apps on Google Play</span></div>
+          <div class="cv-stat"><span class="cv-num cv-num--word">AI</span><span class="cv-lbl">agents &amp; automation</span></div>
+          <div class="cv-stat"><span class="cv-num cv-num--word">Full</span><span class="cv-lbl">stack, end to end</span></div>
+        </div>
+        <div class="cv-badges">
+          <span>Android</span><span>AI Agents</span><span>Flutter</span><span>Web</span><span>Firebase</span><span>ERP &amp; Dashboards</span>
+        </div>
+        <a class="cta-pill" href="mailto:you@example.com">Let's build yours →</a>
+        <p class="signoff-name">[ your email · phone · website ]</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
